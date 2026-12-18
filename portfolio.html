@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mohammed — AI/ML Engineer</title>
+<meta name="claude:search" content="Colorful portfolio of Mohammed, a final-year AI and Machine Learning engineering student in Hyderabad. Shows about, a multilingual voice assistant project, internships, skills, certifications and contact details.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#f6f4ff;--card:rgba(255,255,255,.75);--text:#1a1633;--muted:#5d5880;--line:rgba(120,90,255,.25);--c1:#7c3aed;--c2:#ec4899;--c3:#06b6d4;--c4:#f59e0b;--g:linear-gradient(90deg,var(--c1),var(--c2),var(--c4));box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0820;--card:rgba(28,22,64,.65);--text:#f1eeff;--muted:#a9a3d6;--line:rgba(168,130,255,.3);--c1:#a78bfa;--c2:#f472b6;--c3:#22d3ee;--c4:#fbbf24}}
+:root[data-theme="dark"]{--bg:#0b0820;--card:rgba(28,22,64,.65);--text:#f1eeff;--muted:#a9a3d6;--line:rgba(168,130,255,.3);--c1:#a78bfa;--c2:#f472b6;--c3:#22d3ee;--c4:#fbbf24}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+.blob{position:fixed;border-radius:50%;filter:blur(90px);opacity:.35;z-index:0;pointer-events:none;animation:float 14s ease-in-out infinite}
+.b1{width:340px;height:340px;background:var(--c1);top:-80px;left:-80px}
+.b2{width:300px;height:300px;background:var(--c2);bottom:5%;right:-90px;animation-delay:-5s}
+.b3{width:260px;height:260px;background:var(--c3);top:45%;left:-100px;animation-delay:-9s}
+@keyframes float{50%{transform:translate(40px,-50px) scale(1.15)}}
+.wrap{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:0 20px}
+nav{display:flex;gap:8px;justify-content:flex-end;padding:20px 0;font-size:14px;flex-wrap:wrap}
+nav a{color:var(--text);text-decoration:none;padding:5px 13px;border-radius:999px;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(8px);transition:.25s}
+nav a:hover{background:var(--g);color:#fff;transform:translateY(-3px)}
+header{padding:50px 0 34px;min-height:78vh;display:flex;flex-direction:column;justify-content:center}
+.tag{display:inline-block;align-self:flex-start;font-weight:700;font-size:13px;letter-spacing:.1em;text-transform:uppercase;padding:6px 14px;border-radius:999px;color:#fff;background:linear-gradient(90deg,var(--c3),var(--c1))}
+h1{font-size:clamp(40px,9vw,76px);line-height:1.05;margin:16px 0}
+.grad{background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% auto;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.lead{font-size:19px;color:var(--muted);max-width:600px}
+.btns{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{padding:12px 24px;border-radius:999px;border:2px solid var(--c1);color:var(--text);text-decoration:none;font-weight:700;transition:.25s}
+.btn.p{background:var(--g);border-color:transparent;color:#fff;box-shadow:0 10px 30px -8px var(--c2)}
+.btn:hover{transform:translateY(-4px) scale(1.04)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px}
+.stat{padding:16px;border-radius:16px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(8px)}
+.stat b{display:block;font-size:34px;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:14px}
+section{padding:40px 0}
+h2{font-size:28px;margin:0 0 20px;display:inline-block;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+.card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;backdrop-filter:blur(10px);transition:transform .2s ease,box-shadow .3s;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:var(--g)}
+.card:hover{box-shadow:0 24px 50px -20px var(--c1)}
+.card h3{margin:0 0 6px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{border-radius:999px;padding:7px 16px;font-size:14px;font-weight:600;color:#fff;transition:.25s;cursor:default}
+.chip:nth-child(4n+1){background:linear-gradient(135deg,var(--c1),var(--c2))}
+.chip:nth-child(4n+2){background:linear-gradient(135deg,var(--c3),var(--c1))}
+.chip:nth-child(4n+3){background:linear-gradient(135deg,var(--c2),var(--c4))}
+.chip:nth-child(4n){background:linear-gradient(135deg,var(--c4),var(--c3))}
+.chip:hover{transform:translateY(-5px) rotate(-3deg) scale(1.08)}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s,transform .8s}
+.reveal.in{opacity:1;transform:none}
+footer{padding:30px 0 60px;color:var(--muted);font-size:14px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+<div class="wrap">
+<nav><a href="#about">About</a><a href="#project">Project</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certs">Certifications</a><a href="#contact">Contact</a></nav>
+
+<header>
+<span class="tag">AI / ML Engineer · Hyderabad</span>
+<h1>Hi, I'm <span class="grad">Mohammed.</span></h1>
+<p class="lead">Final-year B.E. student in AI &amp; Machine Learning, building practical, multilingual AI for the languages people actually speak here: Telugu, Hindi and Urdu.</p>
+<div class="btns"><a class="btn p" href="#project">See my project</a><a class="btn" href="#contact">Get in touch</a></div>
+<div class="stats">
+<div class="stat"><b>23+</b><span>Certifications</span></div>
+<div class="stat"><b>6</b><span>Internships, Feb–Mar 2026</span></div>
+<div class="stat"><b>2027</b><span>Graduating</span></div>
+</div>
+</header>
+
+<section id="about" class="reveal">
+<h2>About</h2>
+<p>I'm studying B.E. in Artificial Intelligence &amp; Machine Learning at Nawab Shah Alam Khan College of Engineering and Technology (NSAKCET), Hyderabad, affiliated with Osmania University. Before engineering, I worked as a teacher and in sales, and both shaped how I build: explain clearly, and solve problems for real users.</p>
+<p>I'm now focused on becoming an AI/ML engineer, with a goal of working on large-scale AI systems at companies like Amazon.</p>
+</section>
+
+<section id="project" class="reveal">
+<h2>Featured project</h2>
+<div class="grid"><div class="card tilt">
+<h3>Multilingual Voice Assistant</h3>
+<p>A voice assistant that understands and responds in Telugu, Hindi and Urdu, serving users whom mainstream English-first assistants often overlook. Built as my flagship GitHub portfolio project.</p>
+<div class="chips" style="margin-top:14px"><span class="chip">Speech recognition</span><span class="chip">NLP</span><span class="chip">Multilingual models</span><span class="chip">Python</span></div>
+</div></div>
+</section>
+
+<section id="experience" class="reveal">
+<h2>Experience</h2>
+<p><strong>Six concurrent internships</strong> · Feb–Mar 2026</p>
+<div class="grid"><div class="card tilt"><h3>AI Strategy &amp; Business Intelligence</h3><p>IBM SkillsBuild · CSRBOX · AICTE</p></div></div>
+</section>
+
+<section id="skills" class="reveal">
+<h2>Skills</h2>
+<div class="chips">
+<span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Backpropagation &amp; Bayesian methods</span><span class="chip">Python</span><span class="chip">MERN Stack</span><span class="chip">Web Development</span><span class="chip">Cloud Computing</span><span class="chip">AI Strategy</span><span class="chip">Business Intelligence</span><span class="chip">Generative AI</span><span class="chip">Content &amp; Communication (English, Hinglish)</span>
+</div>
+</section>
+
+<section id="certs" class="reveal">
+<h2>Certifications</h2>
+<p>23+ credentials with particular depth in AI/ML, from:</p>
+<div class="chips"><span class="chip">AWS</span><span class="chip">Cisco</span><span class="chip">IBM</span><span class="chip">Udemy</span><span class="chip">Forage</span></div>
+</section>
+
+<section id="contact" class="reveal">
+<h2>Contact</h2>
+<p>Open to AI/ML internships and entry-level engineering roles.</p>
+<div class="btns"><a class="btn p" href="#contact">Email: add yours here</a><a class="btn" href="#contact">LinkedIn: add yours here</a><a class="btn" href="#contact">GitHub: add yours here</a></div>
+</section>
+
+<footer>© 2026 Mohammed · Hyderabad, India</footer>
+</div>
+
+<script>
+(function(){
+  // scroll reveal
+  try{
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.12});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+  }catch(e){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in')})}
+})();
+</script>
+</body>
+</html>
